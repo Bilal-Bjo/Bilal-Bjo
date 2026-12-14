@@ -1,22 +1,14 @@
-# Bilal Bahjaoui
+<a href="https://www.bilalbahjaoui.com/"><img src="art/cover.jpg" alt="Bilal Bahjaoui, day shift and night shift"></a>
 
-### I build software your business cannot buy off the shelf.
+**By day** I make business software work: Salesforce, AI and custom tools. 13 Salesforce certifications, based in Brussels, founder of [Foxary](https://www.foxary.com/).
 
-Internal tools, CRM systems and focused AI products, from first scope to production.
+**By night** I make my own apps and games. Nobody asked. It is great.
 
-Based in Brussels. I run [Foxary](https://www.foxary.com/) and work directly across product, interface and engineering.
+| | | |
+|---|---|---|
+| [![Foxary Studio](art/studio.jpg)](https://foxarystudio.com/) | [![Slop Hunt](art/slophunt.jpg)](https://slophunt.foxarystudio.com/) | [![Sunbell](art/sunbell.jpg)](https://sunbell.foxarystudio.com/) |
+| My game studio | AI took your job. Take it back with a keyboard. | Carry the lantern, wake the sun. |
+| [![Titan](art/titan.jpg)](https://jointitan.app/) | [![Flame Lock](art/flame.jpg)](https://flamelock.jointitan.app/) | [![Drift](art/drift.jpg)](https://drift.foxary.com/) |
+| Your AI plans the workout, you do the reps. | Locks the apps that eat your day. | Ride out the urge until the habit is gone. |
 
-## Selected work
-
-- **[Titan](https://jointitan.app/)** connects your own ChatGPT or Claude to track meals, build workouts and coach your training.
-- **[Foxary](https://www.foxary.com/)** turns operational problems into custom websites, e-commerce and practical AI.
-- **[Digivolut](https://digivolut.foxary.com/)** automates customer review collection and follow-up for independent businesses.
-- **[Intervolut](https://intervolut.com/)** runs real-time AI interviews that measure readiness before the client call.
-
-## Good problems to bring me
-
-- A critical workflow is held together by spreadsheets, inboxes and manual handoffs.
-- Your CRM no longer fits the way your team actually works.
-- A focused AI idea needs to become a reliable production product.
-
-[Portfolio](https://www.bilalbahjaoui.com/) · [Book a project call](https://cal.com/bilal-bjo-f7gbad/15min) · [LinkedIn](https://www.linkedin.com/in/bilal-bahjaoui/) · [Email](mailto:contact@foxary.com)
+[Website](https://www.bilalbahjaoui.com/) · [Book a call](https://cal.com/bilal-bjo-f7gbad/15min) · [LinkedIn](https://www.linkedin.com/in/bilal-bahjaoui/) · [Email](mailto:contact@foxary.com)
