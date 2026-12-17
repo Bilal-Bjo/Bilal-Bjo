@@ -1,6 +1,6 @@
 <a href="https://www.bilalbahjaoui.com/"><img src="art/cover.jpg" alt="Bilal Bahjaoui, day shift and night shift"></a>
 
-**By day** I make business software work: Salesforce, AI and custom tools. 13 Salesforce certifications, based in Brussels, founder of [Foxary](https://www.foxary.com/).
+**By day** I build and ship web and mobile apps with AI coding agents (Claude Code, Codex). Live apps on the App Store, Google Play and in ChatGPT. Freelance through [Foxary](https://www.foxary.com/), based in Brussels. Salesforce background, 13 certifications.
 
 **By night** I make my own apps and games. Nobody asked. It is great.
 
